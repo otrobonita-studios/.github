@@ -42,7 +42,7 @@ Agents opening this org: [llms.txt](https://github.com/otrobonita-studios/.githu
 
 ### Creative tools and shared assets
 
-- **[brand-assets](https://github.com/otrobonita-studios/brand-assets)**
+- **[safegrade-brand-assets](https://github.com/otrobonita-studios/safegrade-brand-assets)**
   Shared public brand assets for the Safegrade brand only. Kept public so that copyright is stated.
 
 ## Applied systems in development
