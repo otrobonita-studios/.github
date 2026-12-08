@@ -10,7 +10,7 @@ are a shop window. Do not publish default scaffolds, empty READMEs, leftover
 brand names, or pointers to tools that do not live in the repository.
 
 Current public set (3 September 2026): `.github`, `playbook`, `whitepapers`,
-`mark-twain`, `mark-twain-cli`, `brand-assets` (Safegrade app kit, not the studio
+`mark-twain`, `mark-twain-cli`, `safegrade-brand-assets` (Safegrade app kit, not the studio
 wordmark), `marks-awareness` (active experiment; leave to its owner).
 
 ## What “done” means for a public repo

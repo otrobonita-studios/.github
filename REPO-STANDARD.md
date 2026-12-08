@@ -41,5 +41,5 @@ Pinned in the profile README, not merely present:
 3. [mark-twain](https://github.com/otrobonita-studios/mark-twain)
 4. [mark-twain-cli](https://github.com/otrobonita-studios/mark-twain-cli)
 
-`brand-assets` is a Safegrade app kit. `marks-awareness` is an experiment with
+`safegrade-brand-assets` is a Safegrade app kit. `marks-awareness` is an experiment with
 an owner. Neither is the studio's primary shop window.
