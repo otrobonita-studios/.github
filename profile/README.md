@@ -59,7 +59,7 @@ Nine live proofs of concept and demos that turn public data (satellite scenes, m
 - `rhestoricly` — **Rhestoricly** (PoC): rhetorical escalation detection — compares a leader’s speech with that leader’s own history. Live at [rhestoricly.vercel.app](https://rhestoricly.vercel.app/).
 - `parallax` — **Parallax** (Demo): multi-source convergence analysis (Telegram + GDELT) on the Ukraine war. Live at [parallax-ob.vercel.app](https://parallax-ob.vercel.app/).
 - `final-stretch` — **Final Stretch** (Demo): risk-aware spatial routing for a defibrillator drone over Åre. Live at [final-stretch-lac.vercel.app](https://final-stretch-lac.vercel.app/).
-- `overhead` — **Headcount** (PoC): aerial-sensor object detection for horse-herd counting. Live at [headcount.otrobonita.com](https://headcount.otrobonita.com/).
+- **Headcount** ([overhead](https://github.com/otrobonita-studios/overhead)) (PoC): aerial-sensor object detection for horse-herd counting. Live at [headcount.otrobonita.com](https://headcount.otrobonita.com/).
 - `causal-osint` — **Causal OSINT** (PoC): causal inference and escalation tracking on open event data. Live at [causal-osint.vercel.app](https://causal-osint.vercel.app/).
 - `sherlock` — **Sherlock** (Ideation): reopening world events as cold cases (first case MH17). Live at [sherlock-virid-mu.vercel.app](https://sherlock-virid-mu.vercel.app/).
 
