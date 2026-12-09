@@ -1,0 +1,8 @@
+# Caches / secrets
+node_modules/
+.cache/
+.env
+.env.*
+!.env.example
+*.pem
+.DS_Store
